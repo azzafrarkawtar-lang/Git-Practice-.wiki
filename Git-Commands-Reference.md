@@ -41,3 +41,27 @@ git log
 ```
 
 These commands help manage repositories, track changes, collaborate with others, and maintain project history.
+
+## Code Syntax Highlighting
+
+GitHub Wiki supports syntax highlighting for different programming languages.
+
+### Python Example
+
+```python
+def greet():
+    print("Hello, GitHub!")
+
+greet()
+```
+
+### Bash Example
+
+```bash
+git status
+git add .
+git commit -m "Update documentation"
+```
+
+The language name after the opening three backticks tells GitHub which syntax highlighting to apply.
+
